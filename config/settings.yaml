@@ -1,0 +1,47 @@
+provider: "openai"          # openai | anthropic | google | groq
+model: "gpt-6-luna"
+temperature: 0.7
+max_tokens: 16000
+prompt_prefix: ""            # e.g. "/no_think" for reasoning models
+
+language: "EN-UK"
+country: "United Kingdom"
+
+personas: 2
+tasks_per_persona: 4
+
+seeds_dirs:
+  - "seeds/examples_hard"     # task cards that pass every rule: few-shot examples
+  - "seeds/demo_uk_finance"
+
+worldbench_seeds:
+  personas: true
+  tasks_as_examples: false    # released tasks declare no distractors
+  languages: ["EN-UK"]
+  limit: 40
+
+seed_personas_per_prompt: 4
+examples_per_prompt: 2
+max_repairs: 2
+max_task_attempts: 2          # a task still failing after its repairs is regenerated from scratch
+review: true                  # one LLM call per task: every expected value must be asked for or decisive
+
+difficulty:                   # structural rules; "--difficulty off" disables them
+  min_source_files: 2         # the answer combines facts from >= N files (join)
+  min_apps: 2
+  min_distractors: 3
+  distractor_in_answer_file: true
+  min_checkpoints: 2
+  min_sheet_rows: 12
+  answer_row_after: 3
+  answer_not_in_task: true
+files_per_persona: 12         # shared folder size; background files fill the gap
+
+worldbench_dir: "third_party/WorldBench"   # or WORLDBENCH_DIR
+
+operations: ["lookup_update", "send_email", "compose_document", "join", "schedule", "aggregate"]
+
+persona_instructions: ""
+task_instructions: ""
+
+random_seed: 0

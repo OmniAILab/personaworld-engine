@@ -1,0 +1,192 @@
+{
+ "task": "Use the current inspection briefing to identify the matching entry in the listed-building visit tracker, then update only that entry’s Visit_Action. Leave the other tracker entries unchanged.",
+ "operation": "lookup_update",
+ "apps": [
+  "pdf",
+  "excel"
+ ],
+ "files": [
+  {
+   "type": "pdf",
+   "filename": "april_inspection_briefing.pdf",
+   "role": "input",
+   "headings": [
+    "Current inspection briefing",
+    "Tracker instructions",
+    "Archived note"
+   ],
+   "content": {
+    "Current inspection briefing": "Issued 16 April 2026. Case LBC/26/00631 concerns repairs to the rear sash windows at 18 Bootham, York. The owner has confirmed an inspection slot on 22 April 2026 at 10:30. Minster procession access restrictions apply on 20 and 21 April only.",
+    "Tracker instructions": "For the current briefing, when the owner has confirmed an inspection slot, set Visit_Action to 'Rebook to confirmed slot'. If no inspection slot has been confirmed, leave the entry awaiting an access update.",
+    "Archived note": "Superseded note, 8 April 2026: while awaiting an access reply, use 'Hold for access confirmation'. This archived instruction predates the current briefing."
+   }
+  },
+  {
+   "type": "excel",
+   "filename": "listed_building_visit_tracker.xlsx",
+   "role": "target",
+   "rows": [
+    [
+     "Case_Ref",
+     "Site",
+     "Works",
+     "Visit_Date",
+     "Access_Note",
+     "Visit_Action"
+    ],
+    [
+     "LBC/26/00502",
+     "7 Castlegate, York",
+     "Roof valley repairs",
+     "2026-04-08",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00518",
+     "2 Bootham, York",
+     "Stonework inspection",
+     "2026-04-09",
+     "Owner to confirm",
+     "Awaiting access update"
+    ],
+    [
+     "LBC/26/00537",
+     "31 Micklegate, York",
+     "Shopfront paint assessment",
+     "2026-04-10",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00566",
+     "4 Fossgate, York",
+     "Internal plaster inspection",
+     "2026-04-13",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00589",
+     "12 King's Square, York",
+     "Window condition survey",
+     "2026-04-14",
+     "Owner to confirm",
+     "Awaiting access update"
+    ],
+    [
+     "LBC/26/00604",
+     "9 Gillygate, York",
+     "Chimney inspection",
+     "2026-04-15",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00622",
+     "6 Stonegate, York",
+     "Paint-stripping inspection",
+     "2026-04-17",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00631",
+     "18 Bootham, York",
+     "Rear sash window repairs",
+     "2026-04-21",
+     "Owner confirmed 22 April, 10:30",
+     "Awaiting access update"
+    ],
+    [
+     "LBC/26/00631A",
+     "18 Bootham, York",
+     "Front door repairs",
+     "2026-04-22",
+     "Owner to confirm",
+     "Hold - owner confirmation pending"
+    ],
+    [
+     "LBC/26/00645",
+     "22 Micklegate, York",
+     "Rainwater goods inspection",
+     "2026-04-23",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00672",
+     "3 Fossgate, York",
+     "Timber stair inspection",
+     "2026-04-24",
+     "Owner to confirm",
+     "Awaiting access update"
+    ],
+    [
+     "LBC/26/00691",
+     "15 Bootham, York",
+     "Stone window surround inspection",
+     "2026-04-27",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00703",
+     "5 Castlegate, York",
+     "Rooflight inspection",
+     "2026-04-28",
+     "Access confirmed",
+     "Visit booked"
+    ],
+    [
+     "LBC/26/00716",
+     "8 King's Square, York",
+     "Internal beam inspection",
+     "2026-04-29",
+     "Owner to confirm",
+     "Awaiting access update"
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "near_id",
+   "file": "listed_building_visit_tracker.xlsx",
+   "value": "LBC/26/00631A",
+   "why": "This is a different case reference, despite its similarity to the briefing’s case reference."
+  },
+  {
+   "kind": "wrong_scope",
+   "file": "listed_building_visit_tracker.xlsx",
+   "value": "Front door repairs",
+   "why": "This is a different set of works at the same site, not the rear sash window repairs in the briefing."
+  },
+  {
+   "kind": "superseded",
+   "file": "april_inspection_briefing.pdf",
+   "value": "Hold for access confirmation",
+   "why": "This is explicitly identified as an archived instruction superseded by the current briefing."
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_excel_cell_value",
+   "args": {
+    "file": "./data/listed_building_visit_tracker.xlsx",
+    "matches": [
+     {
+      "row": 9,
+      "col": 6,
+      "value": "Rebook to confirmed slot"
+     },
+     {
+      "row": 10,
+      "col": 6,
+      "value": "Hold - owner confirmation pending"
+     }
+    ]
+   }
+  }
+ ]
+}

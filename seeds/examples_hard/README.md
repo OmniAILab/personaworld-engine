@@ -1,0 +1,1 @@
+Task cards that pass every check (join across files, several apps, distractors next to the answer, copyable exact values) and the checker review. Used as few-shot examples; the novelty check stops generated tasks from reusing their identifiers.

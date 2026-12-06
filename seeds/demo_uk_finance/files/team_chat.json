@@ -1,0 +1,20 @@
+{
+ "title": "#ops-canary-wharf",
+ "messages": [
+  {
+   "from": "Priya (Surveillance)",
+   "time": "07:42",
+   "text": "Overnight alerts are in. TX-401 and TX-409 flagged, TX-409 was cleared by the desk head at 07:30."
+  },
+  {
+   "from": "Tom (Desk)",
+   "time": "07:44",
+   "text": "Reminder: the threshold for GBP bonds moved to 110 from 1 March, the old 100 limit is still in last month's pack."
+  },
+  {
+   "from": "Priya (Surveillance)",
+   "time": "07:51",
+   "text": "Breaches go to compliance@firm.example, not to the desk alias."
+  }
+ ]
+}

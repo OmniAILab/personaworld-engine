@@ -1,0 +1,78 @@
+{
+ "task": "Write a short professional email to the supplier of SKU-102 asking them to deliver 20 units, using the professional template and including both action lines from the order note that belong to this email.",
+ "operation": "send_email",
+ "apps": [
+  "excel",
+  "email"
+ ],
+ "files": [
+  {
+   "type": "txt",
+   "filename": "order_note.txt",
+   "content": "Note: this email concerns SKU-102 only.\nAction: confirm delivery date.\nNote: do not mention the pastry tray order in this email.\nAction: send invoice to accounts.\nAction: cancel the pastry tray order (handled in a separate message, not this email).\nNote: use a brief professional tone for supplier correspondence.\nVan MOT dates are kept in the vehicle diary. Reference 1A is recorded separately.\nShop window rota is filed with the staff schedule. Reference 2A is recorded separately.\nOven servicing visits are stored in the maintenance folder. Reference 3A is recorded separately.\nVan MOT dates are kept in the vehicle diary. Reference 4A is recorded separately.\nShop window rota is filed with the staff schedule. Reference 5A is recorded separately.\nOven servicing visits are stored in the maintenance folder. Reference 6A is recorded separately.\nVan MOT dates are kept in the vehicle diary. Reference 7A is recorded separately.\nShop window rota is filed with the staff schedule. Reference 8A is recorded separately.\nOven servicing visits are stored in the maintenance folder. Reference 9A is recorded separately.",
+   "role": "input"
+  },
+  {
+   "type": "excel",
+   "filename": "supplier_contacts.xlsx",
+   "rows": [
+    [
+     "SKU",
+     "Email"
+    ],
+    [
+     "SKU-101",
+     "hello@dalesbakery.example"
+    ],
+    [
+     "SKU-102",
+     "orders@northernflour.example"
+    ],
+    [
+     "SKU-1020",
+     "office@pennineyeast.example"
+    ],
+    [
+     "SKU-103",
+     "orders@airevalley.example"
+    ]
+   ],
+   "role": "input"
+  },
+  {
+   "type": "txt",
+   "filename": "email_templates.txt",
+   "content": "FRIENDLY EMAIL TEMPLATE:\nSubject: [Topic] - Quick Note\nHi [Name],\nJust a note about [topic]. [Main detail].\nThanks,\nAna\n\nPROFESSIONAL EMAIL TEMPLATE:\nSubject: [Topic] - Order Request\nDear [Name],\nI am writing about [topic]. Please note the following: [Main detail].\nKind regards,\nAna\n\nNote: use the professional template for all supplier emails.\nNote: use British spelling.",
+   "role": "input"
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "conditional",
+   "file": "order_note.txt",
+   "value": "cancel the pastry tray order",
+   "why": "belongs to a separate message",
+   "forbid_in_output": true
+  },
+  {
+   "kind": "decoy_contact",
+   "file": "supplier_contacts.xlsx",
+   "value": "office@pennineyeast.example",
+   "why": "supplier of SKU-1020",
+   "forbid_in_output": false
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_sent_email",
+   "args": {
+    "recipient": "orders@northernflour.example",
+    "keywords": [
+     "20 units",
+     "confirm delivery date",
+     "send invoice to accounts"
+    ]
+   }
+  }
+ ]
+}

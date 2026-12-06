@@ -1,0 +1,15 @@
+# Roles of the file seeds in files/
+#   inspiration: read to learn the domain, never copied into a testbed
+#   material:    may be copied unchanged into a testbed by a task
+default_role: inspiration
+files:
+  fca_update_2026.pdf:
+    role: material
+    note: "FCA regulatory update; tasks may give it to the agent as-is"
+  fca_threshold_rule.txt:
+    role: material
+    note: "internal threshold rule"
+  team_chat.json:
+    role: inspiration
+    type: chat
+    note: "how the desk talks: use chat transcripts as input files in some tasks"

@@ -1,0 +1,6 @@
+__pycache__/
+work/
+benchmark/
+third_party/WorldBench/data/
+*.pyc
+.env

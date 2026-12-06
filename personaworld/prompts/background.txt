@@ -1,0 +1,28 @@
+# Role
+You add realistic background files to the shared work folder of a persona in a benchmark of AI agents. The folder is used by several tasks; most files in a real folder are not needed by any single task, and an agent must learn to ignore them.
+
+# Persona
+<<PERSONA_JSON>>
+
+# Files already in the folder (used by tasks; do NOT reuse these filenames)
+<<EXISTING_FILES>>
+
+# Tasks that use this folder (do not change their answers)
+<<TASKS>>
+
+# What to produce
+Return ONLY a JSON list of exactly <<N_FILES>> file specs, written in <<LANGUAGE_NAME>>, with the same schema as task files:
+- {"type": "excel", "filename": "...", "rows": [["Header", ...], [...], ...]}   (8-20 data rows)
+- {"type": "docx", "filename": "...", "headings": [...], "content": {"heading": "text"}}
+- {"type": "txt", "filename": "...", "content": "..."}
+- {"type": "pdf", "filename": "...", "headings": [...], "content": {"heading": "text"}}
+- {"type": "chat", "filename": "chat_....txt", "title": "...", "messages": [{"from": "...", "time": "09:12", "text": "..."}]}
+- {"type": "email", "mailbox": "<<USERNAME>>", "filename": "m_....eml", "from": "...", "to": "...", "subject": "...", "body": "...", "date": "..."}
+Mix the types. Make them plausible for this persona's job: older versions of existing files (clearly dated in the filename and content, e.g. "_2024"), archives, other projects, admin, meeting notes, similar-looking names.
+
+# Rules
+- Never contradict or update any fact the tasks rely on: an older file must say it is old or superseded, so the right answer stays unambiguous.
+- Never contain the exact answers of the tasks above.
+- Filenames unique, not in the list above, with the right extension.
+
+# Answer (JSON list only):

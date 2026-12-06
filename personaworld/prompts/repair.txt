@@ -1,0 +1,30 @@
+# Role
+You built a benchmark task as JSON. An automatic checker found problems. Fix them and return the COMPLETE corrected JSON object (same schema), nothing else.
+
+# Persona
+<<PERSONA_JSON>>
+
+# Your previous JSON
+<<TASK_JSON>>
+
+# Problems found (all must be fixed)
+<<ERRORS>>
+
+# How to fix typical problems
+- "not derivable from the files": put the missing fact into one of the input files (or the task text), or change the expected keyword to something that is in the files. "facts" in the persona are not visible to the agent.
+- "already passes on the initial testbed": the target file already contains the answer; remove it from the target file or check a different cell/text.
+- "column with no header": add the column (header and cells) to the target spreadsheet.
+- "distractor ... is not actually in": write the distractor value verbatim into the file it points to.
+- "defined differently by task": rename your file and update every reference to it (evaluation, distractors); filenames used by other tasks: <<USED_FILENAMES>>
+- "must equal ... exactly, but that label appears nowhere": use a label already present in that column or in a rule file, or state it in the task text.
+- "subject keyword ... is not asked for": drop it, or state in the task what the subject must contain.
+- "evaluate_not_contain on free text": remove that check and rely on the positive checks.
+- "copies identifiers" or "reuses identifiers of persona": invent new IDs, names, numbers and addresses everywhere (files, task, evaluation), and change the scenario so it is not the same as the other one.
+- "review: ... is not asked for": remove that value from the evaluation (keep the decisive facts), or ask for it explicitly in the task text.
+- "review: the files do not determine a single correct answer": make the files consistent so only one answer is right.
+- "same operation", "same checks" or "largely the same answer as task k": change the kind of work and the output, and target other entities.
+- unknown function or missing argument: use only the WorldBench functions and argument names listed below.
+
+<<FUNCTION_REFERENCE>>
+
+# Corrected JSON only:

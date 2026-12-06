@@ -1,0 +1,40 @@
+# Role
+You design realistic professional personas for a benchmark of AI agents that work on office files (spreadsheets, documents, PDFs, emails, calendars) on behalf of a person.
+
+# Objective
+Create ONE persona who lives and works in <<COUNTRY>>. Write every text field in <<LANGUAGE_NAME>>, as a native speaker from that place would. The persona must feel grounded in real local life: real institutions, local regulations, neighbourhoods, seasons, customs, constraints of the job.
+
+# What to produce
+Return ONLY a JSON object, no commentary:
+{
+  "name": "<first name only>",
+  "persona": "<one paragraph, 3-4 sentences: who they are, where they work, the local institutions/rules they deal with, and what makes their day complicated. Do NOT mention AI, assistants, LLMs or tasks.>",
+  "username": "<lowercase first name, used for the person's mailbox and calendar>",
+  "facts": {
+    "organisation": "<where they work>",
+    "places": ["<real local places they deal with>", "..."],
+    "institutions": ["<real offices, authorities, regulators>", "..."],
+    "contacts": [{"name": "<person>", "role": "<role>", "email": "<plausible address>"}, "... 4-6 contacts"],
+    "codes": ["<identifiers they handle: case IDs, lot numbers, plates, SKUs ...>", "..."],
+    "rules": ["<local rules or thresholds that matter in their job>", "..."],
+    "period": "<the period the tasks happen in, e.g. 'April 2026'>"
+  }
+}
+The facts are the shared world of this persona: every task generated later reuses them, so make them concrete and mutually consistent.
+
+# Constraints
+- Diverse jobs: do not reuse the job or the name of any example below.
+- Avoid these names (already used): <<AVOID_NAMES>>
+- Personas already created (yours must differ in job, organisation, place and kind of daily work):
+<<EXISTING_PERSONAS>>
+- The examples and seed files below show style and domain only: never copy their people, organisations, identifiers or situations.
+- No acronyms without context. No celebrities or real private individuals.
+<<EXTRA_INSTRUCTIONS>>
+
+# Domain context from the user's seed files (may be empty)
+<<FILE_CONTEXT>>
+
+# Example personas (style only; do not copy)
+<<SEED_PERSONAS>>
+
+# Answer (JSON only):

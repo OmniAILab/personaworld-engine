@@ -1,0 +1,154 @@
+{
+ "task": "Use the April claims exception note to find the matching bundle in the claims tracker and update only its Review_Status to the specified action label. Leave the other bundles unchanged.",
+ "operation": "lookup_update",
+ "apps": [
+  "excel",
+  "shell"
+ ],
+ "files": [
+  {
+   "type": "excel",
+   "filename": "april_claims_tracker.xlsx",
+   "role": "target",
+   "rows": [
+    [
+     "Bundle_ID",
+     "Dispensing_Date",
+     "Claim_Stream",
+     "Exception",
+     "Review_Status"
+    ],
+    [
+     "RX-EC-2604-011",
+     "2026-04-01",
+     "NHS prescription",
+     "None",
+     "Logged"
+    ],
+    [
+     "RX-EC-2604-012",
+     "2026-04-02",
+     "Pharmacy First",
+     "None",
+     "Logged"
+    ],
+    [
+     "RX-EC-2604-0270",
+     "2026-04-28",
+     "NHS prescription",
+     "Missing patient declaration",
+     "Not started"
+    ],
+    [
+     "RX-EC-2604-014",
+     "2026-04-04",
+     "NHS prescription",
+     "Missing endorsement",
+     "Awaiting review"
+    ],
+    [
+     "RX-EC-2604-018",
+     "2026-04-08",
+     "Pharmacy First",
+     "Missing consultation record",
+     "Awaiting review"
+    ],
+    [
+     "RX-EC-2604-020",
+     "2026-04-12",
+     "NHS prescription",
+     "None",
+     "Logged"
+    ],
+    [
+     "RX-EC-2604-022",
+     "2026-04-17",
+     "Pharmacy First",
+     "Missing patient declaration",
+     "Awaiting review"
+    ],
+    [
+     "RX-EC-2604-027",
+     "2026-04-28",
+     "Pharmacy First",
+     "Missing patient declaration",
+     "Awaiting review"
+    ],
+    [
+     "RX-EC-2604-029",
+     "2026-04-29",
+     "Pharmacy First",
+     "Electronic claim transmission failed",
+     "Awaiting review"
+    ],
+    [
+     "RX-EC-2604-031",
+     "2026-04-22",
+     "NHS prescription",
+     "Missing endorsement",
+     "Awaiting review"
+    ],
+    [
+     "RX-EC-2604-032",
+     "2026-04-24",
+     "Pharmacy First",
+     "None",
+     "Logged"
+    ],
+    [
+     "RX-EC-2604-034",
+     "2026-04-30",
+     "NHS prescription",
+     "None",
+     "Logged"
+    ]
+   ]
+  },
+  {
+   "type": "txt",
+   "filename": "april_claims_exception_note.txt",
+   "role": "input",
+   "content": "April 2026 exception-handling note — reimbursement desk\n\nFor a Pharmacy First claim bundle dispensed on 28 April 2026 where the Exception is Missing patient declaration, set Review_Status to 'Declaration follow-up'.\n\nSuperseded draft guidance: an earlier version said to use 'Hold for resubmission' for this type of exception. Do not apply that superseded label.\n\nConditional instruction: use 'Urgent BSA query' only for Pharmacy First bundles dispensed on 29 April where the electronic claim transmission failed. This does not apply to declaration exceptions.\n\nRoutine reminder: retain the monthly bundle paperwork with the relevant dispensing records. Check the tracker before closing any follow-up."
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "near_id",
+   "file": "april_claims_tracker.xlsx",
+   "value": "RX-EC-2604-0270",
+   "why": "It resembles the bundle identifier but belongs to an NHS prescription, not the Pharmacy First claim described in the note."
+  },
+  {
+   "kind": "superseded",
+   "file": "april_claims_exception_note.txt",
+   "value": "Hold for resubmission",
+   "why": "The note explicitly marks this as a label from superseded draft guidance."
+  },
+  {
+   "kind": "conditional",
+   "file": "april_claims_exception_note.txt",
+   "value": "Urgent BSA query",
+   "why": "This label applies only to a 29 April bundle with a failed electronic claim transmission."
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_excel_cell_value",
+   "args": {
+    "file": "./data/april_claims_tracker.xlsx",
+    "matches": [
+     {
+      "row": 9,
+      "col": 5,
+      "value": "Declaration follow-up"
+     },
+     {
+      "row": 4,
+      "col": 5,
+      "value": "Not started"
+     }
+    ]
+   }
+  }
+ ]
+}

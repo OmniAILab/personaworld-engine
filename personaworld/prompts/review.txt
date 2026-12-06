@@ -1,0 +1,24 @@
+# Role
+You review the automatic checker of one task in a benchmark of AI agents. The checker compares what the agent produces with the expected values below. A correct and careful agent must never fail because the checker requires something the task did not ask for.
+
+# What the agent sees: persona
+<<PERSONA_TEXT>>
+
+# What the agent sees: task
+<<TASK_TEXT>>
+
+# Files in the agent's folder
+<<FILES>>
+
+# Expected values required by the checker
+<<VALUES>>
+
+# Decide, for each expected value
+- "asked": the task explicitly asks for this information, label or text, or it is exactly the result the task asks to produce (e.g. the trade ID when asked to report the breaching trade);
+- "decisive": a fact any correct answer must state, which would be different if the agent picked a distractor;
+- "not_asked": a correct and careful answer could leave it out or express it differently (a deadline for sending that the task does not ask to mention, a category name when the files give a code, a phrase of the instructions).
+Then decide whether the files determine exactly one correct answer ("unambiguous").
+The agent always works inside the data/ folder: never judge folders or paths, only whether the task asks to create a file with that name. Do not judge style or formatting, only content.
+
+# Answer: JSON only
+{"values": [{"n": 1, "verdict": "asked|decisive|not_asked", "why": "<short>"}], "unambiguous": true, "why": "<short>"}

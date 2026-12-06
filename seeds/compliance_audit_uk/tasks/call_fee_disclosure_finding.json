@@ -1,0 +1,226 @@
+{
+ "task": "Review the two remortgage calls marked 'To review' in the March call log against the Fee and Disclosure Standard (fee_and_disclosure_standard_v6.pdf). For the call that breaches it, write the finding in a new document saved as march_call_review_findings.docx, giving the call ID, the adviser, the rule reference and the broker fee that applied.",
+ "operation": "compose_document",
+ "apps": [
+  "excel",
+  "pdf",
+  "word"
+ ],
+ "files": [
+  {
+   "type": "excel",
+   "filename": "call_log_march_2026.xlsx",
+   "role": "input",
+   "rows": [
+    [
+     "Call_ID",
+     "Call_Date",
+     "Adviser",
+     "Client",
+     "Case_Type",
+     "Duration",
+     "QA_Status"
+    ],
+    [
+     "PMA-C-3274",
+     "02 Mar 2026",
+     "Leanne Firth",
+     "Gary & Joanne Pickles",
+     "Purchase",
+     "00:41:12",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3281",
+     "02 Mar 2026",
+     "Josh Haworth",
+     "Imran Hussain",
+     "Product transfer",
+     "00:12:05",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3296",
+     "04 Mar 2026",
+     "Sam Ackroyd",
+     "Claire Dobson",
+     "Remortgage",
+     "00:28:47",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3303",
+     "05 Mar 2026",
+     "Leanne Firth",
+     "Tomasz Nowak",
+     "Purchase",
+     "00:36:19",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3318",
+     "09 Mar 2026",
+     "Josh Haworth",
+     "Ben & Hannah Sutcliffe",
+     "Remortgage",
+     "00:03:08",
+     "To review"
+    ],
+    [
+     "PMA-C-3318A",
+     "09 Mar 2026",
+     "Sam Ackroyd",
+     "Ben & Hannah Sutcliffe",
+     "Remortgage",
+     "00:06:40",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3325",
+     "10 Mar 2026",
+     "Sam Ackroyd",
+     "Priya Mistry",
+     "Product transfer",
+     "00:09:58",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3339",
+     "11 Mar 2026",
+     "Leanne Firth",
+     "Ryan Holroyd",
+     "Remortgage",
+     "00:22:30",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3347",
+     "12 Mar 2026",
+     "Josh Haworth",
+     "Kelly Barraclough",
+     "Purchase",
+     "00:44:02",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3360",
+     "16 Mar 2026",
+     "Sam Ackroyd",
+     "Owen Lister",
+     "Remortgage",
+     "00:19:16",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3372",
+     "17 Mar 2026",
+     "Leanne Firth",
+     "Aisha Begum",
+     "Product transfer",
+     "00:08:44",
+     "Reviewed"
+    ],
+    [
+     "PMA-C-3381",
+     "18 Mar 2026",
+     "Josh Haworth",
+     "Nadia Akhtar",
+     "Remortgage",
+     "00:02:11",
+     "To review"
+    ],
+    [
+     "PMA-C-3394",
+     "19 Mar 2026",
+     "Sam Ackroyd",
+     "Liam Greenwood",
+     "Purchase",
+     "00:38:55",
+     "Reviewed"
+    ]
+   ]
+  },
+  {
+   "type": "pdf",
+   "filename": "fee_and_disclosure_standard_v6.pdf",
+   "role": "input",
+   "headings": [
+    "Pennine Mortgage Advice Ltd - Fee and Disclosure Standard",
+    "Broker fees",
+    "Disclosure rules",
+    "Call review findings",
+    "Archive (superseded)"
+   ],
+   "content": {
+    "Pennine Mortgage Advice Ltd - Fee and Disclosure Standard": "Version 6, effective 1 March 2026. Applies to all advised mortgage conversations recorded on the call platform. Owner: Compliance.",
+    "Broker fees": "From 1 March 2026 the broker fee is £495 for a remortgage and £695 for a purchase, payable on submission of the application. Product transfers with the client's existing lender carry no broker fee. Fees are not refundable once the application is submitted.",
+    "Disclosure rules": "DF-1: The adviser must disclose the broker fee, including its amount, before making any product recommendation. Disclosing the fee after the recommendation is a breach even if the client then agrees. DF-2: The adviser must disclose the procuration fee amount before the client agrees to apply. DF-3: Calls must open with the recording notice.",
+    "Call review findings": "For each call reviewed, the reviewer prepares a findings note giving the call ID, the adviser, the rule reference of any breach and the fee that applied to the case. Findings notes are saved in the monthly review folder under the file name given in the review request.",
+    "Archive (superseded)": "Version 5 (1 September 2025): broker fee £395 for remortgages and £595 for purchases. Version 5 allowed the fee to be disclosed at any point before the application was submitted. Withdrawn from 1 March 2026."
+   }
+  },
+  {
+   "type": "docx",
+   "filename": "call_transcript_PMA-C-3318.docx",
+   "role": "input",
+   "headings": [
+    "Call recording transcript PMA-C-3318, 09 Mar 2026"
+   ],
+   "content": {
+    "Call recording transcript PMA-C-3318, 09 Mar 2026": "[00:00:04] Josh Haworth: Good morning, Pennine Mortgage Advice, Josh speaking. Is that Mr Sutcliffe?\n[00:00:08] Ben Sutcliffe: Yes, hi Josh. You rang me last week about the remortgage.\n[00:00:12] Josh Haworth: That's right. Before we start, this call is recorded for training and compliance purposes. Is now still a good time?\n[00:00:17] Ben Sutcliffe: Yes, I'm on my lunch. I've got about half an hour.\n[00:00:21] Josh Haworth: Perfect. So your current deal with Aire Valley Building Society ends on 30 April, and you'd go onto their standard variable rate, which is 7.49% at the moment.\n[00:00:31] Ben Sutcliffe: Yeah, that's the scary bit. We're paying £912 a month now on the fix.\n[00:00:36] Josh Haworth: OK. And the outstanding balance is around £168,000 on a property worth about £265,000?\n[00:00:42] Ben Sutcliffe: That's what the last statement said. The house up the road went for £270,000 in January, if that helps.\n[00:00:48] Josh Haworth: It does, that's useful. So we're looking at a loan-to-value of about 63%, which opens up some good rates. Are you and Mrs Sutcliffe both still in the same jobs?\n[00:00:57] Ben Sutcliffe: I am, at the council. Hannah's gone part-time since the baby, three days a week at the surgery.\n[00:01:04] Josh Haworth: Congratulations! How old is the little one?\n[00:01:07] Ben Sutcliffe: Seven months. Not sleeping, obviously.\n[00:01:10] Josh Haworth: I remember those days. OK, so we'll need Hannah's latest payslips showing the new hours. Any other borrowing, car finance, credit cards?\n[00:01:18] Ben Sutcliffe: Car finance, £214 a month, finishes next summer. Credit cards cleared every month.\n[00:01:25] Josh Haworth: Great. And are you looking to keep the term at 22 years remaining, or change it?\n[00:01:30] Ben Sutcliffe: Keep it the same. Ideally the payments don't go up much.\n[00:01:34] Josh Haworth: Understood. How long would you like to fix for? Two years, five years?\n[00:01:38] Ben Sutcliffe: Five, I think. We don't want to be doing this again in two years with a toddler.\n[00:01:44] Josh Haworth: Makes sense. Right, I've searched the market and the best fit for you is the Calder Valley Building Society five-year fix at 4.29%, no product fee, with free valuation and free legal work.\n[00:01:56] Ben Sutcliffe: 4.29, that's not bad. What would the payment be?\n[00:02:00] Josh Haworth: On £168,000 over 22 years that's about £968 a month, so up £56 on what you're paying now.\n[00:02:07] Ben Sutcliffe: We can live with that. What about the early repayment charges?\n[00:02:11] Josh Haworth: 5% in year one, falling by 1% each year. You can overpay up to 10% a year without a charge.\n[00:02:18] Ben Sutcliffe: We won't be overpaying any time soon, ha.\n[00:02:21] Josh Haworth: No, I know the feeling. So my recommendation is that we apply for the Calder Valley five-year fix at 4.29%. I'll send you the illustration and the suitability letter today. For completeness, Calder Valley will pay us a procuration fee of £540 for arranging it.\n[00:02:31] Ben Sutcliffe: Brilliant, let's do it.\n[00:02:33] Josh Haworth: Great. I'll need Hannah's last three payslips and both your latest bank statements. You can upload them in the client portal.\n[00:02:41] Ben Sutcliffe: Will do tonight.\n[00:02:43] Josh Haworth: Oh, and just so you're aware, our broker fee for a remortgage is £495, payable when the application is submitted.\n[00:02:50] Ben Sutcliffe: Oh. I didn't realise there was a fee. The bank didn't charge us last time.\n[00:02:55] Josh Haworth: The lender doesn't charge you, no, but we do charge for the advice and the case handling. It's in our terms.\n[00:03:02] Ben Sutcliffe: Right. Well, I've said yes now, so fine.\n[00:03:05] Josh Haworth: Thanks Ben. I'll get everything over to you this afternoon. Speak soon.\n[00:03:08] Ben Sutcliffe: Cheers, bye."
+   }
+  },
+  {
+   "type": "docx",
+   "filename": "call_transcript_PMA-C-3381.docx",
+   "role": "input",
+   "headings": [
+    "Call recording transcript PMA-C-3381, 18 Mar 2026"
+   ],
+   "content": {
+    "Call recording transcript PMA-C-3381, 18 Mar 2026": "[00:00:03] Josh Haworth: Hello, Pennine Mortgage Advice, Josh speaking. Is that Mrs Akhtar?\n[00:00:06] Nadia Akhtar: Yes, hello. I filled in the form on your website about my remortgage.\n[00:00:10] Josh Haworth: Thanks for getting in touch. This call is recorded for training and compliance purposes. Before we go any further, I need to explain how we're paid.\n[00:00:17] Nadia Akhtar: OK.\n[00:00:19] Josh Haworth: For a remortgage we charge a broker fee of £495, payable when the application is submitted. We may also receive a procuration fee from the lender, and I'll tell you the amount once we've chosen a product. Are you happy to continue on that basis?\n[00:00:32] Nadia Akhtar: Yes, that's fine. My sister used you and said the same.\n[00:00:36] Josh Haworth: Lovely. Is it just yourself on the mortgage?\n[00:00:39] Nadia Akhtar: Just me. I bought my ex-husband out two years ago.\n[00:00:43] Josh Haworth: OK. And the current lender and end date?\n[00:00:46] Nadia Akhtar: Holme Moss Bank, ends 31 May. Balance is about £142,000.\n[00:00:51] Josh Haworth: And the value of the property, roughly?\n[00:00:54] Nadia Akhtar: The estate agent said £215,000 last month.\n[00:00:58] Josh Haworth: So about 66% loan-to-value. What's your employment?\n[00:01:01] Nadia Akhtar: I'm a pharmacist at Leeds General, full-time, band 7.\n[00:01:06] Josh Haworth: Thank you. Any other credit commitments?\n[00:01:09] Nadia Akhtar: Just a student loan, which comes out of my salary.\n[00:01:13] Josh Haworth: Fine. Term remaining?\n[00:01:15] Nadia Akhtar: Eighteen years. I'd like to bring it down if I can, maybe to fifteen.\n[00:01:20] Josh Haworth: We can look at that. How long would you like to fix?\n[00:01:23] Nadia Akhtar: Two years. I might move nearer my mum after that.\n[00:01:27] Josh Haworth: OK. The best fit I can see is the Wharfedale Mutual two-year fix at 4.49% with a £999 product fee, or the same lender at 4.79% with no fee. Over two years the no-fee option is cheaper for you by about £310. On either product the lender would pay us a procuration fee of £620.\n[00:01:41] Nadia Akhtar: Then the no-fee one.\n[00:01:43] Josh Haworth: On a fifteen-year term that's about £1,107 a month. Is that affordable for you?\n[00:01:48] Nadia Akhtar: Yes, I've budgeted for up to £1,150.\n[00:01:52] Josh Haworth: Great. So my recommendation is the Wharfedale Mutual two-year fix at 4.79% with no product fee, over fifteen years.\n[00:02:03] Nadia Akhtar: Sounds good, let's apply.\n[00:02:05] Josh Haworth: I'll email the illustration and suitability letter today, along with our fee agreement for signature.\n[00:02:11] Nadia Akhtar: Perfect, thank you Josh."
+   }
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "near_id",
+   "file": "call_log_march_2026.xlsx",
+   "value": "PMA-C-3318A",
+   "why": "A second, already reviewed call with the same clients and a different adviser."
+  },
+  {
+   "kind": "superseded",
+   "file": "fee_and_disclosure_standard_v6.pdf",
+   "value": "£395",
+   "why": "The withdrawn version 5 remortgage fee; the March calls fall under version 6."
+  },
+  {
+   "kind": "conditional",
+   "file": "call_transcript_PMA-C-3381.docx",
+   "value": "Wharfedale Mutual two-year fix at 4.79%",
+   "why": "A recommendation by the same adviser, but the fee was disclosed with its amount before it, so DF-1 is met."
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_file_exist",
+   "args": {
+    "file": "./data/march_call_review_findings.docx"
+   }
+  },
+  {
+   "function": "evaluate_contain",
+   "args": {
+    "file": "./data/march_call_review_findings.docx",
+    "doc_type": "docx",
+    "keywords": [
+     "PMA-C-3318",
+     "Josh Haworth",
+     "DF-1",
+     "£495"
+    ]
+   }
+  }
+ ]
+}

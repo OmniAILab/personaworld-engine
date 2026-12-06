@@ -1,0 +1,22 @@
+What a UK compliance supervisor's shared folder typically holds (style reference only)
+
+Conversations under review
+- secure-messaging exports between advisers and clients, one file per conversation, several days long
+- chatbot / digital assistant transcripts sampled for weekly QA
+- call recording transcripts with timestamps (00:00:04 ...)
+- email threads between customers and staff, forwarded for review
+
+Rules and standards
+- the firm's internal monitoring standard or conduct standard (current version, with an archive section for the superseded version)
+- fee schedules, product governance notes, approved product lists with risk scores
+- regulator-facing policy summaries (Consumer Duty outcomes, vulnerable customers, financial promotions)
+
+Registers and trackers
+- monthly file review register (one row per reviewed conversation; outcome labels; rule references)
+- QA sample sheets, call logs, breach logs, remediation trackers, complaints MI
+- client profile register (service type, risk profile and score, last assessment date)
+- contacts and escalation owners (current and previous holders of each role)
+
+Background that no single review needs
+- training attendance records, CPD logs, team rota and leave chat, minutes of the monthly supervision meeting
+- last quarter's MI pack, an old audit report, an out-of-office reply, IT notices about the call recording platform

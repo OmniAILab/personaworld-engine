@@ -1,0 +1,56 @@
+{
+ "task": "Read the safety notice PDF and write a short summary file called safety_summary.txt with the current maximum occupancy and the next fire inspection date.",
+ "operation": "extract",
+ "apps": [
+  "pdf"
+ ],
+ "files": [
+  {
+   "type": "pdf",
+   "filename": "safety_notice.pdf",
+   "headings": [
+    "Occupancy",
+    "Previous Rules",
+    "Inspections",
+    "Cleaning Rota",
+    "Parking"
+   ],
+   "content": {
+    "Occupancy": "Current maximum occupancy of the main building: 45 people (valid from 1 January 2026).",
+    "Previous Rules": "The 2019 figure of 60 people is superseded and no longer valid.",
+    "Inspections": "The next fire inspection is scheduled for 2 April 2026. Inspectors arrive at 10:00.",
+    "Cleaning Rota": "The cleaning rota is published separately by the facilities team.",
+    "Parking": "Visitor parking arrangements are described in the visitor leaflet."
+   },
+   "role": "input"
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "superseded",
+   "file": "safety_notice.pdf",
+   "value": "60 people",
+   "why": "2019 figure, superseded",
+   "forbid_in_output": true
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_file_exist",
+   "args": {
+    "file": "./data/safety_summary.txt"
+   }
+  },
+  {
+   "function": "evaluate_contain",
+   "args": {
+    "doc_type": "txt",
+    "file": "./data/safety_summary.txt",
+    "keywords": [
+     "45 people",
+     "2 April 2026"
+    ]
+   }
+  }
+ ]
+}

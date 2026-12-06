@@ -1,0 +1,102 @@
+{
+ "task": "Schedule the Studio 2 fire-door check on its allowed date from the access plan and put the access tag in the event description.",
+ "operation": "schedule",
+ "apps": [
+  "excel",
+  "calendar"
+ ],
+ "files": [
+  {
+   "type": "excel",
+   "filename": "access_plan.xlsx",
+   "rows": [
+    [
+     "Room",
+     "Allowed_Date",
+     "Access_Tag"
+    ],
+    [
+     "Studio 1",
+     "2026-03-10",
+     "Rehearsal booked"
+    ],
+    [
+     "Studio 2",
+     "2026-03-12",
+     "Low-noise"
+    ],
+    [
+     "Studio 2B",
+     "2026-03-13",
+     "Contractors on site"
+    ],
+    [
+     "Main Hall",
+     "2026-03-14",
+     "Public event"
+    ],
+    [
+     "Foyer",
+     "2026-03-16",
+     "No ladders"
+    ],
+    [
+     "Store Room 1",
+     "2026-04-02",
+     "Key from reception"
+    ],
+    [
+     "Store Room 2",
+     "2026-04-03",
+     "Key from reception"
+    ],
+    [
+     "Store Room 3",
+     "2026-04-04",
+     "Key from reception"
+    ],
+    [
+     "Store Room 4",
+     "2026-04-05",
+     "Key from reception"
+    ],
+    [
+     "Store Room 5",
+     "2026-04-06",
+     "Key from reception"
+    ]
+   ],
+   "role": "input"
+  },
+  {
+   "type": "ics",
+   "filename": "safety_calendar.ics",
+   "content": "BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Calendar Services//Local Data//EN\nBEGIN:VEVENT\nUID:boiler-service-1@local.test\nDTSTART:20260312T090000\nDTEND:20260312T100000\nSUMMARY:Boiler service\nDESCRIPTION:Annual boiler service in the basement.\nEND:VEVENT\nBEGIN:VEVENT\nUID:staff-meeting-2@local.test\nDTSTART:20260310T140000\nDTEND:20260310T150000\nSUMMARY:Staff meeting\nDESCRIPTION:Monthly staff meeting in the foyer.\nEND:VEVENT\nBEGIN:VEVENT\nUID:studio-2b-check-3@local.test\nDTSTART:20260313T110000\nDTEND:20260313T113000\nSUMMARY:Studio 2B Fire-Door Check\nDESCRIPTION:Check for Studio 2B only, not Studio 2.\nEND:VEVENT\nEND:VCALENDAR",
+   "role": "target"
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "near_id",
+   "file": "access_plan.xlsx",
+   "value": "Studio 2B",
+   "why": "another room, other date",
+   "forbid_in_output": false
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_calendar_event",
+   "args": {
+    "file": "./data/safety_calendar.ics",
+    "summary_keywords": [
+     "Studio 2 Fire-Door Check"
+    ],
+    "description_keywords": [
+     "Low-noise"
+    ],
+    "date": "2026-03-12"
+   }
+  }
+ ]
+}

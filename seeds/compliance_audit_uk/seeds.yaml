@@ -1,0 +1,27 @@
+# Compliance supervision of financial conversations (UK)
+#   inspiration: read to learn the domain, never copied into a testbed
+default_role: inspiration
+files:
+  style_adviser_chat.json:
+    role: inspiration
+    type: chat
+    note: >-
+      Style of the conversations under review. Write every conversation the agent must read as a docx or pdf
+      file (a secure-messaging export, a call transcript, a chatbot log), one line per message
+      '[time] Name: text', never as a chat or txt file. Each conversation file is LONG and realistic:
+      25-45 messages (or call transcript lines with timestamps), over one or more days, with greetings,
+      small talk, digressions, figures quoted by both sides, and the compliance-relevant moment buried in the
+      middle, never announced. Nobody in a conversation says whether it is compliant. Give each task at least
+      two conversations: one that breaches exactly one numbered rule, and one that looks risky but complies
+      (an exception, a warning given in time, a scope exclusion).
+  supervisor_folder_inventory.txt:
+    role: inspiration
+    note: >-
+      The kinds of files in a UK compliance supervisor's folder. Each task gives the agent an internal standard
+      with numbered operational rules (thresholds, required statements, scope exceptions, exact outcome labels,
+      an archive section with the superseded version), the conversations, and registers to join (client
+      profiles, product lists, logs, contacts). The verdict must follow mechanically from one rule: exactly one
+      rule decides each conversation. Each task of a persona uses its own standard on a different area
+      (e.g. fee disclosure, vulnerable customers, identity verification) with its own title and rule prefix,
+      and the task text names that standard's file name. Background files make the folder look real: rotas, minutes, MI packs,
+      training logs, older reviews. All in UK English, with UK firms, places, regulators and money (£).

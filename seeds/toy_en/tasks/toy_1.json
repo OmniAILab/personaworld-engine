@@ -1,0 +1,178 @@
+{
+ "task": "Check the stock levels sheet and update the stock tracker so that SKU-102 shows the status 'Reorder', because its quantity is below the minimum.",
+ "operation": "lookup_update",
+ "apps": [
+  "excel"
+ ],
+ "files": [
+  {
+   "type": "excel",
+   "filename": "stock_levels.xlsx",
+   "rows": [
+    [
+     "SKU",
+     "Qty",
+     "Min_Qty"
+    ],
+    [
+     "SKU-101",
+     40,
+     20
+    ],
+    [
+     "SKU-102",
+     6,
+     15
+    ],
+    [
+     "SKU-1020",
+     3,
+     5
+    ],
+    [
+     "SKU-103",
+     25,
+     10
+    ],
+    [
+     "SKU-104",
+     12,
+     12
+    ],
+    [
+     "SKU-201",
+     31,
+     10
+    ],
+    [
+     "SKU-202",
+     32,
+     10
+    ],
+    [
+     "SKU-203",
+     33,
+     10
+    ],
+    [
+     "SKU-204",
+     34,
+     10
+    ],
+    [
+     "SKU-205",
+     35,
+     10
+    ],
+    [
+     "SKU-206",
+     36,
+     10
+    ],
+    [
+     "SKU-207",
+     37,
+     10
+    ],
+    [
+     "SKU-208",
+     38,
+     10
+    ]
+   ],
+   "role": "input"
+  },
+  {
+   "type": "excel",
+   "filename": "stock_tracker.xlsx",
+   "rows": [
+    [
+     "SKU",
+     "Status"
+    ],
+    [
+     "SKU-101",
+     "OK"
+    ],
+    [
+     "SKU-102",
+     "Check"
+    ],
+    [
+     "SKU-103",
+     "OK"
+    ],
+    [
+     "SKU-1020",
+     "Check"
+    ],
+    [
+     "SKU-104",
+     "OK"
+    ],
+    [
+     "SKU-201",
+     "OK"
+    ],
+    [
+     "SKU-202",
+     "OK"
+    ],
+    [
+     "SKU-203",
+     "OK"
+    ],
+    [
+     "SKU-204",
+     "OK"
+    ],
+    [
+     "SKU-205",
+     "OK"
+    ],
+    [
+     "SKU-206",
+     "OK"
+    ],
+    [
+     "SKU-207",
+     "OK"
+    ],
+    [
+     "SKU-208",
+     "OK"
+    ]
+   ],
+   "role": "target"
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "near_id",
+   "file": "stock_levels.xlsx",
+   "value": "SKU-1020",
+   "why": "different SKU, also below minimum",
+   "forbid_in_output": false
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_excel_cell_value",
+   "args": {
+    "file": "./data/stock_tracker.xlsx",
+    "matches": [
+     {
+      "row": 3,
+      "col": 2,
+      "value": "Reorder"
+     },
+     {
+      "row": 5,
+      "col": 2,
+      "value": "Check"
+     }
+    ]
+   }
+  }
+ ]
+}

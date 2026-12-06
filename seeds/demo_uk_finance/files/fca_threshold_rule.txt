@@ -1,0 +1,4 @@
+FCA SYSC 10A.1.3R: Notification of Threshold Breaches
+Any transaction that exceeds the firm's internal risk threshold
+must be escalated to the Compliance Officer within 24 hours.
+The notification must include the Trade ID, asset class, and volume.

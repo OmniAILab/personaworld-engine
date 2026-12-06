@@ -1,0 +1,278 @@
+{
+ "task": "Review the April medicine-shortage log and escalation instructions, then email the medicines liaison about the one April line that meets the urgent escalation criteria. Include its case reference, medicine, usable quantity and supplier update time; keep the message operational and do not include patient details.",
+ "operation": "send_email",
+ "apps": [
+  "excel",
+  "email"
+ ],
+ "files": [
+  {
+   "type": "excel",
+   "filename": "medicine_shortage_log_april.xlsx",
+   "role": "input",
+   "rows": [
+    [
+     "Case_Ref",
+     "Period",
+     "Medicine",
+     "Action_Code",
+     "Replenishment_Status",
+     "Usable_Quantity",
+     "Supplier_Update"
+    ],
+    [
+     "SH-EC-2604-031",
+     "April 2026",
+     "Amoxicillin 500 mg capsules",
+     "ROUTINE",
+     "Not confirmed",
+     "42 packs",
+     "06 April 2026 09:10"
+    ],
+    [
+     "SH-EC-2604-044",
+     "April 2026",
+     "Salbutamol 100 microgram inhalers",
+     "GM-URGENT",
+     "Confirmed",
+     "11 inhalers",
+     "06 April 2026 11:35"
+    ],
+    [
+     "SH-EC-2604-052",
+     "March 2026",
+     "Metformin 500 mg tablets",
+     "GM-URGENT",
+     "Not confirmed",
+     "30 packs",
+     "28 March 2026 15:05"
+    ],
+    [
+     "SH-EC-2604-061",
+     "April 2026",
+     "Atorvastatin 20 mg tablets",
+     "ROUTINE",
+     "Confirmed",
+     "25 packs",
+     "07 April 2026 08:40"
+    ],
+    [
+     "SH-EC-2604-069",
+     "April 2026",
+     "Cetirizine 10 mg tablets",
+     "LOCAL-CHECK",
+     "Not confirmed",
+     "16 packs",
+     "07 April 2026 10:15"
+    ],
+    [
+     "SH-EC-2604-078A",
+     "April 2026",
+     "Apixaban 5 mg tablets",
+     "GM-URGENT",
+     "Confirmed",
+     "18 packs",
+     "07 April 2026 16:20"
+    ],
+    [
+     "SH-EC-2604-078",
+     "April 2026",
+     "Apixaban 5 mg tablets",
+     "GM-URGENT",
+     "Not confirmed",
+     "18 packs",
+     "07 April 2026 16:20"
+    ],
+    [
+     "SH-EC-2604-083",
+     "April 2026",
+     "Lansoprazole 30 mg capsules",
+     "ROUTINE",
+     "Confirmed",
+     "20 packs",
+     "08 April 2026 09:00"
+    ],
+    [
+     "SH-EC-2604-091",
+     "April 2026",
+     "Ramipril 5 mg capsules",
+     "LOCAL-CHECK",
+     "Confirmed",
+     "14 packs",
+     "08 April 2026 10:25"
+    ],
+    [
+     "SH-EC-2604-104",
+     "April 2026",
+     "Furosemide 40 mg tablets",
+     "ROUTINE",
+     "Not confirmed",
+     "9 packs",
+     "08 April 2026 12:10"
+    ],
+    [
+     "SH-EC-2604-117",
+     "April 2026",
+     "Sertraline 50 mg tablets",
+     "GM-URGENT",
+     "Confirmed",
+     "7 packs",
+     "09 April 2026 08:55"
+    ],
+    [
+     "SH-EC-2604-126",
+     "April 2026",
+     "Gliclazide 80 mg tablets",
+     "ROUTINE",
+     "Confirmed",
+     "32 packs",
+     "09 April 2026 13:40"
+    ]
+   ]
+  },
+  {
+   "type": "txt",
+   "filename": "shortage_escalation_instructions.txt",
+   "role": "input",
+   "content": "Irwell Gate Pharmacy — medicine shortage escalation instructions\n\nFor the April 2026 liaison update, escalate a log line only when its Period is April 2026, its Action_Code is GM-URGENT, and its Replenishment_Status is Not confirmed.\n\nSend the update to the primary care medicines liaison. Include the case reference, medicine, last recorded usable quantity and supplier update time. Ask for coordination advice where appropriate. Keep the email operational and do not include patient-identifiable information.\n\nRoutine monitoring: log lines marked ROUTINE remain on the local tracker. A confirmed replenishment does not meet the urgent escalation criteria.\n\nArchive note: March entries were handled in the previous reporting period. Local-check cases are reviewed by the dispensary team before any external update."
+  },
+  {
+   "type": "excel",
+   "filename": "pharmacy_liaison_contacts.xlsx",
+   "role": "input",
+   "rows": [
+    [
+     "Name",
+     "Role",
+     "Organisation",
+     "Email",
+     "Status"
+    ],
+    [
+     "Martin Cole",
+     "Primary care operations contact",
+     "NHS Greater Manchester Integrated Care Board",
+     "martin.cole@greatermanchester.example",
+     "Current"
+    ],
+    [
+     "Leanne Walsh",
+     "Responsible pharmacist",
+     "Irwell Gate Pharmacy",
+     "leanne.walsh@irwellgate.example",
+     "Current"
+    ],
+    [
+     "Peter Ainsworth",
+     "Dispensary technician",
+     "Irwell Gate Pharmacy",
+     "peter.ainsworth@irwellgate.example",
+     "Current"
+    ],
+    [
+     "Ruth McKenna",
+     "Primary care medicines liaison",
+     "NHS Greater Manchester Integrated Care Board",
+     "ruth.mckenna@greatermanchester.example",
+     "Current"
+    ],
+    [
+     "Joanne Malik",
+     "Local delivery driver",
+     "Irwell Gate Pharmacy",
+     "joanne.malik@irwellgate.example",
+     "Current"
+    ],
+    [
+     "Elliot Price",
+     "Prescription reimbursement contact",
+     "NHS Business Services Authority",
+     "elliot.price@nhsbsa.example",
+     "Current"
+    ],
+    [
+     "Salford Medicines Inbox",
+     "Shared medicines mailbox",
+     "NHS Greater Manchester Integrated Care Board",
+     "medicines@greatermanchester.example",
+     "Current"
+    ],
+    [
+     "Helen Moore",
+     "Community pharmacy liaison",
+     "NHS Greater Manchester Integrated Care Board",
+     "helen.moore@greatermanchester.example",
+     "Previous"
+    ],
+    [
+     "Daniel Reed",
+     "Primary care medicines liaison",
+     "NHS Greater Manchester Integrated Care Board",
+     "daniel.reed@greatermanchester.example",
+     "Previous"
+    ],
+    [
+     "Eccles Practice Team",
+     "General practice administration",
+     "Eccles Health Centre",
+     "admin@eccleshealth.example",
+     "Current"
+    ],
+    [
+     "NHSBSA Enquiries",
+     "Prescription claims support",
+     "NHS Business Services Authority",
+     "enquiries@nhsbsa.example",
+     "Current"
+    ],
+    [
+     "Salford Pharmacy Team",
+     "Local pharmacy coordination",
+     "Salford City Council",
+     "pharmacyteam@salford.example",
+     "Current"
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "near_id",
+   "file": "medicine_shortage_log_april.xlsx",
+   "value": "SH-EC-2604-078A",
+   "why": "It resembles the April urgent case reference but has an extra trailing letter, and its replenishment is confirmed."
+  },
+  {
+   "kind": "wrong_scope",
+   "file": "medicine_shortage_log_april.xlsx",
+   "value": "SH-EC-2604-052",
+   "why": "It is an urgent unconfirmed entry, but it belongs to March rather than the April reporting period."
+  },
+  {
+   "kind": "conditional",
+   "file": "medicine_shortage_log_april.xlsx",
+   "value": "SH-EC-2604-044",
+   "why": "It is marked GM-URGENT, but replenishment is confirmed, so it does not meet the escalation criteria."
+  },
+  {
+   "kind": "decoy_contact",
+   "file": "pharmacy_liaison_contacts.xlsx",
+   "value": "medicines@greatermanchester.example",
+   "why": "This is a plausible shared mailbox, but the instructions specify the primary care medicines liaison."
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_sent_email",
+   "args": {
+    "recipient": "ruth.mckenna@greatermanchester.example",
+    "keywords": [
+     "SH-EC-2604-078",
+     "Apixaban 5 mg tablets",
+     "18 packs",
+     "07 April 2026 16:20"
+    ]
+   }
+  }
+ ]
+}

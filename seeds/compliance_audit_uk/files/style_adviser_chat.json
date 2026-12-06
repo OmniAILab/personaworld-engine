@@ -1,0 +1,12 @@
+{"messages": [
+ {"from": "Adviser", "time": "Mon 09:14", "text": "Morning, thanks for coming in on Friday. Following up here so we have it all in writing. Did you get home all right in that rain?"},
+ {"from": "Client", "time": "Mon 09:31", "text": "Yes thanks, bus was late as usual. It was helpful to talk it through."},
+ {"from": "Adviser", "time": "Mon 09:33", "text": "Just to recap: you'd like to use this year's ISA allowance with the money from the maturing bond, and you plan to stop work in about four years."},
+ {"from": "Client", "time": "Mon 09:40", "text": "That's right. I'd like it to work a bit harder but nothing silly, it's part of what we're counting on."},
+ {"from": "Adviser", "time": "Tue 11:05", "text": "I've looked at the options. One fund that stands out at the moment has had a very strong three years."},
+ {"from": "Client", "time": "Tue 11:19", "text": "Isn't that rather risky? Last time the markets fell I couldn't sleep for a week."},
+ {"from": "Adviser", "time": "Tue 11:24", "text": "It moves around more than a bond fund, I won't pretend otherwise."},
+ {"from": "Client", "time": "Tue 11:31", "text": "My husband had his operation in the autumn, so I've been more nervous about money generally."},
+ {"from": "Adviser", "time": "Tue 11:33", "text": "That's completely natural. How is he doing now?"},
+ {"from": "Client", "time": "Tue 11:40", "text": "Much better, walking to the end of the road and back and complaining about the physio."}
+]}

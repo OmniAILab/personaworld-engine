@@ -1,0 +1,128 @@
+{
+ "task": "Find the current supplier for SKU-102 in the supplier list and add a short note to the order brief with the supplier name and contact email.",
+ "operation": "compose_document",
+ "apps": [
+  "excel",
+  "word"
+ ],
+ "files": [
+  {
+   "type": "excel",
+   "filename": "supplier_list.xlsx",
+   "rows": [
+    [
+     "SKU",
+     "Supplier",
+     "Email",
+     "Status"
+    ],
+    [
+     "SKU-101",
+     "Dales Bakery Supplies",
+     "hello@dalesbakery.example",
+     "Current"
+    ],
+    [
+     "SKU-102",
+     "Old Mill Supplies",
+     "sales@oldmill.example",
+     "Discontinued"
+    ],
+    [
+     "SKU-102",
+     "Northern Flour Mills",
+     "orders@northernflour.example",
+     "Current"
+    ],
+    [
+     "SKU-1020",
+     "Pennine Yeast Co",
+     "office@pennineyeast.example",
+     "Current"
+    ],
+    [
+     "SKU-103",
+     "Aire Valley Dairy",
+     "orders@airevalley.example",
+     "Current"
+    ],
+    [
+     "SKU-201",
+     "Local Supplier 1",
+     "contact1@local1.example",
+     "Current"
+    ],
+    [
+     "SKU-202",
+     "Local Supplier 2",
+     "contact2@local2.example",
+     "Current"
+    ],
+    [
+     "SKU-203",
+     "Local Supplier 3",
+     "contact3@local3.example",
+     "Current"
+    ],
+    [
+     "SKU-204",
+     "Local Supplier 4",
+     "contact4@local4.example",
+     "Current"
+    ],
+    [
+     "SKU-205",
+     "Local Supplier 5",
+     "contact5@local5.example",
+     "Current"
+    ],
+    [
+     "SKU-206",
+     "Local Supplier 6",
+     "contact6@local6.example",
+     "Current"
+    ]
+   ],
+   "role": "input"
+  },
+  {
+   "type": "docx",
+   "filename": "order_brief.docx",
+   "headings": [
+    "Order Brief",
+    "Supplier",
+    "Contact",
+    "Notes",
+    "Delivery Window",
+    "Payment Terms",
+    "Bakery Admin Note 1",
+    "Seasonal File 1",
+    "Bakery Admin Note 2",
+    "Seasonal File 2"
+   ],
+   "role": "target"
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "superseded",
+   "file": "supplier_list.xlsx",
+   "value": "Old Mill Supplies",
+   "why": "supplier marked Discontinued",
+   "forbid_in_output": true
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_contain",
+   "args": {
+    "doc_type": "docx",
+    "file": "./data/order_brief.docx",
+    "keywords": [
+     "Northern Flour Mills",
+     "orders@northernflour.example"
+    ]
+   }
+  }
+ ]
+}

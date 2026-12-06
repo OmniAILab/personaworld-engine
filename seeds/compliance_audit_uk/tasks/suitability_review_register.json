@@ -1,0 +1,515 @@
+{
+ "task": "Complete the two pending rows of the March file review register: review the Mowat and Fairlie secure-messaging conversations against our current Suitability Monitoring Standard (suitability_monitoring_standard_v4.pdf), using the client profile register and the approved fund register, and fill in Fund_Code, Review_Outcome and Rule_Ref for each.",
+ "operation": "lookup_update",
+ "apps": [
+  "excel",
+  "pdf"
+ ],
+ "files": [
+  {
+   "type": "excel",
+   "filename": "file_review_register_march_2026.xlsx",
+   "role": "target",
+   "rows": [
+    [
+     "Review_ID",
+     "Conversation_File",
+     "Client_Ref",
+     "Adviser",
+     "Fund_Code",
+     "Review_Outcome",
+     "Rule_Ref"
+    ],
+    [
+     "FR-2603-01",
+     "chat_2026-03-02_lindsay.pdf",
+     "TF-C-2104",
+     "Callum Reid",
+     "FTH-02",
+     "No breach",
+     "N/A"
+    ],
+    [
+     "FR-2603-02",
+     "chat_2026-03-02_macphail.pdf",
+     "TF-C-2137",
+     "Priya Natarajan",
+     "CEM-09",
+     "No breach",
+     "N/A"
+    ],
+    [
+     "FR-2603-03",
+     "chat_2026-03-03_baird.pdf",
+     "TF-C-2168",
+     "Callum Reid",
+     "NGI-21",
+     "Breach - suitability",
+     "SR-4"
+    ],
+    [
+     "FR-2603-04",
+     "chat_2026-03-04_henderson.pdf",
+     "TF-C-2203",
+     "Iain Gillies",
+     "FTH-02",
+     "No breach",
+     "N/A"
+    ],
+    [
+     "FR-2603-05",
+     "chat_2026-03-05_mowbray.pdf",
+     "TF-C-2219",
+     "Iain Gillies",
+     "CGS-07",
+     "No breach",
+     "N/A"
+    ],
+    [
+     "FR-2603-06",
+     "chat_2026-03-05_corrie.pdf",
+     "TF-C-2245",
+     "Callum Reid",
+     "LCB-12",
+     "No breach",
+     "N/A"
+    ],
+    [
+     "FR-2603-07",
+     "chat_2026-03-06_paterson.pdf",
+     "TF-C-2258",
+     "Iain Gillies",
+     "NSI-20",
+     "No breach",
+     "N/A"
+    ],
+    [
+     "FR-2603-08",
+     "chat_2026-03-06_kerr.pdf",
+     "TF-C-2276",
+     "Priya Natarajan",
+     "FTH-03",
+     "Breach - disclosure",
+     "SR-3"
+    ],
+    [
+     "FR-2603-09",
+     "chat_2026-03-09_mowat.pdf",
+     "TF-C-2291",
+     "Callum Reid",
+     "",
+     "",
+     ""
+    ],
+    [
+     "FR-2603-10",
+     "chat_2026-03-10_ogilvie.pdf",
+     "TF-C-2304",
+     "Priya Natarajan",
+     "ASH-41",
+     "Refer to supervisor",
+     "N/A"
+    ],
+    [
+     "FR-2603-11",
+     "chat_2026-03-16_fairlie.pdf",
+     "TF-C-2190",
+     "Priya Natarajan",
+     "",
+     "",
+     ""
+    ],
+    [
+     "FR-2603-12",
+     "chat_2026-03-17_grant.pdf",
+     "TF-C-2318",
+     "Iain Gillies",
+     "LGB-11",
+     "No breach",
+     "N/A"
+    ],
+    [
+     "FR-2603-13",
+     "chat_2026-03-18_abernethy.pdf",
+     "TF-C-2333",
+     "Callum Reid",
+     "CEM-09",
+     "No breach",
+     "N/A"
+    ]
+   ]
+  },
+  {
+   "type": "pdf",
+   "filename": "chat_2026-03-09_mowat.pdf",
+   "role": "input",
+   "headings": [
+    "Secure messaging: Callum Reid and Agnes Mowat (TF-C-2291), 9-12 March 2026"
+   ],
+   "content": {
+    "Secure messaging: Callum Reid and Agnes Mowat (TF-C-2291), 9-12 March 2026": "[Mon 09 Mar 2026 09:14] Callum Reid: Good morning Mrs Mowat, thanks for coming in on Friday. As promised I'm following up here on the secure messaging so we have everything in writing. Did you get home all right in that rain?\n[Mon 09 Mar 2026 09:31] Agnes Mowat: Morning Callum. Yes thank you, the 23 was late as usual but I got home dry enough. Thank you for your time, it was helpful to talk it through.\n[Mon 09 Mar 2026 09:33] Callum Reid: Not at all. Just to recap what we discussed: you'd like to use this year's ISA allowance with the £20,000 from the maturing fixed-term bond at Lothian Savings, and you plan to retire from the practice in about four years. Your objective, as agreed, is growth ahead of inflation over those four years without taking more risk than your Cautious profile allows.\n[Mon 09 Mar 2026 09:40] Agnes Mowat: That's right. The bond matures on the 27th. I'd like it working a bit harder than it has been but I don't want anything silly. I'm 61 now and that money is part of what we're counting on when I stop work.\n[Mon 09 Mar 2026 09:42] Callum Reid: Understood. And your existing ISA with us stays where it is in the Firth Cautious Managed portfolio, so this is a fresh £20,000.\n[Mon 09 Mar 2026 09:49] Agnes Mowat: Yes. Alasdair says I should leave the old one alone and I agree with him for once!\n[Mon 09 Mar 2026 09:50] Callum Reid: Ha, sensible man. I'll put some thoughts together and come back to you tomorrow.\n[Tue 10 Mar 2026 11:05] Callum Reid: Hello again. I've had a look at the options for the new money. One fund that stands out at the moment is the Caldera Global Smaller Companies Fund. It's had a very strong three years and the manager has an excellent long-term record.\n[Tue 10 Mar 2026 11:19] Agnes Mowat: Smaller companies? Isn't that rather risky? I remember the last time the markets fell I couldn't sleep for a week.\n[Tue 10 Mar 2026 11:24] Callum Reid: It does move around more than a bond fund, I won't pretend otherwise. But over a four-year horizon there's time to ride out the bumps, and it gives you exposure to growth you won't get from the big household names.\n[Tue 10 Mar 2026 11:31] Agnes Mowat: I suppose. When we did the questionnaire back in 2022 I think it came out as Balanced, but honestly I've felt more nervous since Alasdair's operation.\n[Tue 10 Mar 2026 11:33] Callum Reid: That's completely natural. How is he doing now?\n[Tue 10 Mar 2026 11:40] Agnes Mowat: Much better thank you. Walking to the end of the road and back every day, and complaining about the physio, which is a good sign.\n[Tue 10 Mar 2026 11:41] Callum Reid: Glad to hear it. Please pass on my best.\n[Tue 10 Mar 2026 11:52] Agnes Mowat: I will. Can I ask what would happen to the £20,000 if things went badly? Could I lose a lot of it?\n[Tue 10 Mar 2026 11:58] Callum Reid: In a bad year a fund like this can fall significantly, perhaps 20-30% at the worst point. Historically it has recovered, but there are no guarantees and I have to be clear that you could get back less than you put in.\n[Tue 10 Mar 2026 12:10] Agnes Mowat: Thirty percent would be £6,000. That's our new boiler and then some. I really can't afford to lose that much this close to stopping work.\n[Tue 10 Mar 2026 12:14] Callum Reid: I hear you. What I'd say is that you wouldn't need to touch this money on day one of retirement, and you'd still have the existing cautious ISA as your stable base.\n[Tue 10 Mar 2026 12:20] Agnes Mowat: Hmm. Is there something in between? I saw an advert for an equity income fund from the same people.\n[Tue 10 Mar 2026 12:26] Callum Reid: Yes, the Caldera Global Equity Income Fund. It's steadier and pays a dividend, but it has lagged the smaller companies fund quite a bit. My view is the smaller companies fund gives you the better chance of beating inflation, which is the objective we agreed on Monday.\n[Tue 10 Mar 2026 12:35] Callum Reid: Have a think and let me know if you have questions. I'll write up the recommendation in the meantime.\n[Tue 10 Mar 2026 12:44] Agnes Mowat: All right. I'll speak to Alasdair tonight.\n[Tue 10 Mar 2026 12:46] Callum Reid: Lovely, speak tomorrow.\n[Wed 11 Mar 2026 08:58] Agnes Mowat: Morning Callum. I talked it over with Alasdair last night. He thinks if you're recommending it then it's probably fine, but he also said not to put it all in one place.\n[Wed 11 Mar 2026 09:06] Callum Reid: Good morning. That's a fair instinct generally, though this fund is itself spread across several hundred companies in different countries, so it is diversified within itself.\n[Wed 11 Mar 2026 09:15] Agnes Mowat: Right. So it would be the whole £20,000 in that one fund?\n[Wed 11 Mar 2026 09:18] Callum Reid: That's my recommendation, yes: the full £20,000 into the Caldera Global Smaller Companies Fund within your Stocks and Shares ISA, invested once the bond proceeds arrive on the 27th.\n[Wed 11 Mar 2026 09:29] Agnes Mowat: And the charges?\n[Wed 11 Mar 2026 09:33] Callum Reid: The fund's ongoing charge is 0.92% a year, plus our usual 0.5% advice fee on the new money. It's all set out in the suitability report I'll send this afternoon.\n[Wed 11 Mar 2026 09:41] Agnes Mowat: OK. I'll read it properly before I sign anything.\n[Wed 11 Mar 2026 09:42] Callum Reid: Please do, and do ring me if anything isn't clear.\n[Wed 11 Mar 2026 15:47] Callum Reid: Suitability report now in your documents area, together with the key information document for the fund.\n[Wed 11 Mar 2026 19:12] Agnes Mowat: Thank you. I've had a quick look. It's quite long! I'll go through it at the weekend.\n[Thu 12 Mar 2026 10:03] Agnes Mowat: One more question. If I wanted to take the money out in an emergency, how quickly could I get it?\n[Thu 12 Mar 2026 10:09] Callum Reid: Usually within a week of the sell instruction, but remember the value could be down at that moment.\n[Thu 12 Mar 2026 10:15] Agnes Mowat: Understood. Well, I trust you. Let's go ahead with what you've recommended.\n[Thu 12 Mar 2026 10:17] Callum Reid: Thank you Mrs Mowat. I'll prepare the application and it will go in as soon as the bond money lands."
+   }
+  },
+  {
+   "type": "pdf",
+   "filename": "chat_2026-03-16_fairlie.pdf",
+   "role": "input",
+   "headings": [
+    "Secure messaging: Priya Natarajan and Douglas Fairlie (TF-C-2190), 16-18 March 2026"
+   ],
+   "content": {
+    "Secure messaging: Priya Natarajan and Douglas Fairlie (TF-C-2190), 16-18 March 2026": "[Mon 16 Mar 2026 14:02] Douglas Fairlie: Afternoon. I'd like to put £15,000 into the Caldera Global Smaller Companies Fund in my dealing account, please. I know what I'm buying, I just need it placed.\n[Mon 16 Mar 2026 14:09] Priya Natarajan: Good afternoon Mr Fairlie. Happy to help. Just to confirm, your account with us is execution-only, so we won't be assessing whether this investment is suitable for you or giving you advice on it.\n[Mon 16 Mar 2026 14:15] Douglas Fairlie: Yes, that's fine. I've held smaller companies funds for twenty years. I read the factsheet last night.\n[Mon 16 Mar 2026 14:18] Priya Natarajan: Thank you. As this fund is classed as higher risk, I'm required to point you to the key information document. It's linked on the fund page in your account.\n[Mon 16 Mar 2026 14:26] Douglas Fairlie: Seen it. Risk indicator 6 out of 7, I know.\n[Mon 16 Mar 2026 14:27] Priya Natarajan: Perfect. Would you like the £15,000 invested from your cash balance today?\n[Mon 16 Mar 2026 14:30] Douglas Fairlie: Yes please. Actually, is the cash balance definitely over £15,000? I moved some to my wife's account last week.\n[Mon 16 Mar 2026 14:34] Priya Natarajan: Your available cash is £18,412.36, so there's enough.\n[Mon 16 Mar 2026 14:36] Douglas Fairlie: Good. Go ahead.\n[Mon 16 Mar 2026 14:38] Priya Natarajan: Before I place it: the instruction is to buy £15,000 of the Caldera Global Smaller Companies Fund, accumulation units, in your general dealing account. Is that correct?\n[Mon 16 Mar 2026 14:41] Douglas Fairlie: Accumulation, yes. Not the ISA, I've already used this year's allowance.\n[Mon 16 Mar 2026 14:43] Priya Natarajan: Noted, general dealing account. The deal will be placed at the next valuation point, which is noon tomorrow.\n[Mon 16 Mar 2026 14:47] Douglas Fairlie: That's fine. While I have you, can you tell me if the equity income fund from Caldera is any good? My brother-in-law swears by it.\n[Mon 16 Mar 2026 14:52] Priya Natarajan: I'm sorry, on an execution-only basis I can't give you a view on whether it's right for you. I can send you its factsheet and key information document if that's useful.\n[Mon 16 Mar 2026 14:55] Douglas Fairlie: Fair enough, I thought you'd say that. Send them over.\n[Mon 16 Mar 2026 14:58] Priya Natarajan: Done, they're in your documents area now.\n[Mon 16 Mar 2026 15:04] Douglas Fairlie: Thanks. Also my address has changed, we've moved to Portobello. Do I need to fill in a form?\n[Mon 16 Mar 2026 15:08] Priya Natarajan: You can update it in Settings > Personal details, and we'll ask for a recent utility bill or council tax letter. Once it's verified the change shows within two working days.\n[Mon 16 Mar 2026 15:12] Douglas Fairlie: Council tax letter I have. Will do tonight.\n[Mon 16 Mar 2026 15:13] Priya Natarajan: Great. Anything else I can help with today?\n[Mon 16 Mar 2026 15:20] Douglas Fairlie: One thing. If the fund drops 10% in a week will you warn me?\n[Mon 16 Mar 2026 15:24] Priya Natarajan: We don't send individual price alerts on execution-only accounts, but you can set your own alerts under Watchlist, and we'll always send the statements required on your account.\n[Mon 16 Mar 2026 15:27] Douglas Fairlie: OK, I'll set one up. Thanks Priya.\n[Tue 17 Mar 2026 12:41] Priya Natarajan: Mr Fairlie, your purchase has been placed at the noon valuation point: 9,174.312 units at 163.50p, total £15,000.00. The contract note is in your documents area.\n[Tue 17 Mar 2026 13:02] Douglas Fairlie: Received, thanks.\n[Wed 18 Mar 2026 09:15] Douglas Fairlie: Address updated and council tax letter uploaded.\n[Wed 18 Mar 2026 09:22] Priya Natarajan: Thank you, the verification team will confirm by Friday."
+   }
+  },
+  {
+   "type": "pdf",
+   "filename": "suitability_monitoring_standard_v4.pdf",
+   "role": "input",
+   "headings": [
+    "Purpose and scope",
+    "Recording outcomes",
+    "SR-1 to SR-3",
+    "SR-4 Risk alignment",
+    "Scope exceptions",
+    "Archive: version 3 wording (superseded)",
+    "Escalation"
+   ],
+   "content": {
+    "Purpose and scope": "Thistle & Forth Wealth Management Ltd. Suitability Monitoring Standard, version 4, effective 1 February 2026. This standard sets out how the Supervision team reviews adviser conversations held on the secure messaging channel and records the outcome in the monthly file review register. It replaces version 3 (dated 1 June 2024) in full.",
+    "Recording outcomes": "Each reviewed conversation receives exactly one Review_Outcome, using one of these labels only: 'No breach', 'Breach - suitability', 'Breach - disclosure', 'Refer to supervisor'. Where a breach is recorded, Rule_Ref gives the rule number (for example SR-4). Where no breach is recorded, Rule_Ref is 'N/A'. The reviewer also records in Fund_Code the product code of the fund recommended or bought, as listed in the approved fund register.",
+    "SR-1 to SR-3": "SR-1: Advisers must confirm the client's objectives and time horizon in writing before a recommendation. SR-2: Every recommendation must be followed by a suitability report within 2 working days. SR-3: Charges must be disclosed before the client agrees to proceed.",
+    "SR-4 Risk alignment": "SR-4: For advised clients, recommending a fund whose risk score in the approved fund register is more than 1 point above the client's current Risk_Score in the client profile register is a breach, unless an insistent-client form is on file. The current Risk_Score is the one recorded at the latest assessment; earlier questionnaires do not apply.",
+    "Scope exceptions": "SR-4 does not apply to execution-only transactions, where the client gives the instruction and no advice is given. Record such conversations as 'No breach' with Rule_Ref 'N/A', provided the adviser stated that no advice was given.",
+    "Archive: version 3 wording (superseded)": "Version 3 (1 June 2024) treated a fund as misaligned only where its risk score was more than 2 points above the client's score, and allowed advisers to rely on the client's most favourable questionnaire result in the previous three years. This wording is withdrawn and must not be used for reviews from 1 February 2026.",
+    "Escalation": "Conversations recorded as a breach are escalated to the Head of Compliance at the monthly supervision meeting. Reviewers should not contact clients directly."
+   }
+  },
+  {
+   "type": "excel",
+   "filename": "client_profile_register.xlsx",
+   "role": "input",
+   "rows": [
+    [
+     "Client_Ref",
+     "Client_Name",
+     "Service_Type",
+     "Risk_Profile",
+     "Risk_Score",
+     "Last_Assessed",
+     "Adviser"
+    ],
+    [
+     "TF-C-2104",
+     "Morag Lindsay",
+     "Advised",
+     "Balanced",
+     4,
+     "05 Nov 2025",
+     "Callum Reid"
+    ],
+    [
+     "TF-C-2137",
+     "Euan MacPhail",
+     "Advised",
+     "Adventurous",
+     6,
+     "19 Dec 2025",
+     "Priya Natarajan"
+    ],
+    [
+     "TF-C-2168",
+     "Fiona Baird",
+     "Advised",
+     "Cautious",
+     3,
+     "08 Jan 2026",
+     "Callum Reid"
+    ],
+    [
+     "TF-C-2190",
+     "Douglas Fairlie",
+     "Execution-only",
+     "Not assessed",
+     "",
+     "",
+     "Priya Natarajan"
+    ],
+    [
+     "TF-C-2203",
+     "Kirsty Henderson",
+     "Advised",
+     "Balanced",
+     4,
+     "21 Jan 2026",
+     "Iain Gillies"
+    ],
+    [
+     "TF-C-2219",
+     "Agnes Mowbray",
+     "Advised",
+     "Adventurous",
+     6,
+     "02 Feb 2026",
+     "Iain Gillies"
+    ],
+    [
+     "TF-C-2245",
+     "Hamish Corrie",
+     "Advised",
+     "Cautious-Balanced",
+     3,
+     "12 Feb 2026",
+     "Callum Reid"
+    ],
+    [
+     "TF-C-2258",
+     "Shona Paterson",
+     "Execution-only",
+     "Not assessed",
+     "",
+     "",
+     "Iain Gillies"
+    ],
+    [
+     "TF-C-2276",
+     "Ross Kerr",
+     "Advised",
+     "Balanced-Adventurous",
+     5,
+     "20 Feb 2026",
+     "Priya Natarajan"
+    ],
+    [
+     "TF-C-2291",
+     "Agnes Mowat",
+     "Advised",
+     "Cautious",
+     3,
+     "14 Jan 2026",
+     "Callum Reid"
+    ],
+    [
+     "TF-C-2304",
+     "Neil Ogilvie",
+     "Advised",
+     "Balanced",
+     4,
+     "24 Feb 2026",
+     "Priya Natarajan"
+    ],
+    [
+     "TF-C-2318",
+     "Elspeth Grant",
+     "Advised",
+     "Cautious",
+     2,
+     "27 Feb 2026",
+     "Iain Gillies"
+    ],
+    [
+     "TF-C-2333",
+     "Martin Abernethy",
+     "Advised",
+     "Adventurous",
+     6,
+     "03 Mar 2026",
+     "Callum Reid"
+    ]
+   ]
+  },
+  {
+   "type": "excel",
+   "filename": "approved_fund_register.xlsx",
+   "role": "input",
+   "rows": [
+    [
+     "Fund_Code",
+     "Fund_Name",
+     "Asset_Class",
+     "Risk_Score",
+     "OCF",
+     "Approved_From",
+     "Status"
+    ],
+    [
+     "FTH-01",
+     "Firth Cautious Managed",
+     "Multi-asset",
+     3,
+     "0.68%",
+     "01 Apr 2022",
+     "Approved"
+    ],
+    [
+     "FTH-02",
+     "Firth Balanced Managed",
+     "Multi-asset",
+     4,
+     "0.71%",
+     "01 Apr 2022",
+     "Approved"
+    ],
+    [
+     "FTH-03",
+     "Firth Growth Managed",
+     "Multi-asset",
+     5,
+     "0.74%",
+     "01 Apr 2022",
+     "Approved"
+    ],
+    [
+     "LGB-11",
+     "Lothian Gilt Index",
+     "UK gilts",
+     3,
+     "0.15%",
+     "15 Sep 2023",
+     "Approved"
+    ],
+    [
+     "LCB-12",
+     "Lothian Corporate Bond",
+     "Corporate bonds",
+     3,
+     "0.42%",
+     "15 Sep 2023",
+     "Approved"
+    ],
+    [
+     "NSI-20",
+     "North Sea UK Index",
+     "UK equity",
+     5,
+     "0.10%",
+     "01 Jan 2024",
+     "Approved"
+    ],
+    [
+     "NGI-21",
+     "North Sea Global Index",
+     "Global equity",
+     5,
+     "0.12%",
+     "01 Jan 2024",
+     "Approved"
+    ],
+    [
+     "CGE-07",
+     "Caldera Global Equity Income",
+     "Global equity income",
+     4,
+     "0.85%",
+     "01 Jul 2024",
+     "Approved"
+    ],
+    [
+     "CGS-07",
+     "Caldera Global Smaller Companies",
+     "Global smaller companies",
+     6,
+     "0.92%",
+     "01 Jul 2024",
+     "Approved"
+    ],
+    [
+     "CEM-09",
+     "Caldera Emerging Markets",
+     "Emerging market equity",
+     6,
+     "1.05%",
+     "01 Jul 2024",
+     "Approved"
+    ],
+    [
+     "TPR-30",
+     "Tay Property Income",
+     "Property",
+     5,
+     "0.96%",
+     "01 Mar 2025",
+     "Under review"
+    ],
+    [
+     "ASH-41",
+     "Ashgrove Absolute Return",
+     "Absolute return",
+     4,
+     "0.88%",
+     "01 Oct 2025",
+     "Approved"
+    ],
+    [
+     "CGS-70",
+     "Caldera Global Smaller Companies (closed share class)",
+     "Global smaller companies",
+     6,
+     "1.42%",
+     "01 Jul 2019",
+     "Withdrawn"
+    ]
+   ]
+  }
+ ],
+ "distractors": [
+  {
+   "kind": "near_id",
+   "file": "approved_fund_register.xlsx",
+   "value": "CGS-70",
+   "why": "A withdrawn share class with almost the same code and name; the conversations concern the approved fund."
+  },
+  {
+   "kind": "near_duplicate",
+   "file": "client_profile_register.xlsx",
+   "value": "Agnes Mowbray",
+   "why": "A different client with a similar name and an Adventurous score of 6; using her profile hides the breach."
+  },
+  {
+   "kind": "superseded",
+   "file": "suitability_monitoring_standard_v4.pdf",
+   "value": "more than 2 points above",
+   "why": "Version 3 threshold, withdrawn from 1 February 2026; under it the Mowat case would not be a breach."
+  },
+  {
+   "kind": "conditional",
+   "file": "chat_2026-03-16_fairlie.pdf",
+   "value": "Risk indicator 6 out of 7",
+   "why": "The same high-risk fund, but bought execution-only with a no-advice statement, so SR-4 does not apply."
+  }
+ ],
+ "evaluation": [
+  {
+   "function": "evaluate_excel_cell_value",
+   "args": {
+    "file": "./data/file_review_register_march_2026.xlsx",
+    "matches": [
+     {
+      "row": 10,
+      "col": 5,
+      "value": "CGS-07"
+     },
+     {
+      "row": 10,
+      "col": 6,
+      "value": "Breach - suitability"
+     },
+     {
+      "row": 10,
+      "col": 7,
+      "value": "SR-4"
+     },
+     {
+      "row": 12,
+      "col": 6,
+      "value": "No breach"
+     },
+     {
+      "row": 12,
+      "col": 7,
+      "value": "N/A"
+     }
+    ]
+   }
+  }
+ ]
+}
